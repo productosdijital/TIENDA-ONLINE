@@ -1,0 +1,24 @@
+TALLER: CREA TU PROPIA TIENDA ONLINE DESDE CERO
+
+ENLACE DE PAGO CONFIGURADO
+https://pay.hotmart.com/A106696836P?bid=1784225656938
+
+PRECIO MOSTRADO
+- Precio normal: $47 USD
+- Oferta actual: $14.99 USD
+
+CARACTERÍSTICAS
+- Diseño premium morado, negro y dorado.
+- Todos los botones principales abren Hotmart.
+- Módulos dinámicos tipo acordeón.
+- El usuario puede presionar cada módulo para abrir o cerrar la información.
+- Mockup de soporte por WhatsApp.
+- Mockup de mentorías grupales.
+- Animaciones al hacer scroll.
+- Efecto 3D en la portada.
+- Diseño adaptable a computadora, tablet y celular.
+
+ARCHIVOS
+- index.html
+- tienda_online_desde_cero_landing_independiente.html
+- assets/
