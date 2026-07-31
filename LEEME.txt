@@ -1,7 +1,7 @@
 TALLER: CREA TU PROPIA TIENDA ONLINE DESDE CERO
 
 ENLACE DE PAGO CONFIGURADO
-https://pay.hotmart.com/A106696836P?bid=1784225656938
+https://pay.hotmart.com/A106696836P?off=driv6kap&checkoutMode=10&bid=1785506058760
 
 PRECIO MOSTRADO
 - Precio normal: $47 USD
